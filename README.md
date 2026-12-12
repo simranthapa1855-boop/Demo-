@@ -4,8 +4,11 @@ This repository contains all the coding files etc learnt in introduction to prog
 
 ##
 
-![laptop](https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80)
+![kic logo](https://www.kantipurinternational.edu.np/brand/kic-logo-light.png)
+
+
 ### HTML elements demonstrated
+
 This beigner friendly wabepage includes the following elements:
 -Headings for organising topics 
 -Paragraphs for presenting information 
